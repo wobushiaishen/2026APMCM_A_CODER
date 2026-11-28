@@ -25,44 +25,7 @@ This repository contains the full analytical pipeline developed for a county-sca
 
 ---
 
-## Directory Structure
 
-    .
-    ├── code/                       # Source code and environment specification
-    │   ├── pixi.toml               # Reproducible environment manifest
-    │   ├── pixi.lock               # Environment lock file
-    │   ├── stage1_dataset.py       # Preprocessing → 8-channel dataset builder
-    │   ├── stage2_train.py         # U-Net + CBAM training, 5-model comparison
-    │   ├── stage3_intensity.py     # Intensity classification + Monte-Carlo
-    │   ├── stage4_hengzhou.py      # Hengzhou inference, 3 transfer schemes
-    │   ├── stage5_assessment.py    # 6-indicator MCDA risk surface
-    │   ├── stage5_assessment7in.py # 7-indicator MCDA (strictly matches Problem 4)
-    │   ├── stage6_evacuation.py    # Dijkstra evacuation, dual-scenario
-    │   ├── make_advanced_figures.py
-    │   └── make_appendix_figures.py
-    │
-    ├── core_dataresult/            # Tabular results consumed by the paper
-    │   ├── stage2_comparison_result.csv
-    │   ├── stage3_sensitivity_stats.csv
-    │   ├── stage4_area_decomposition.csv
-    │   ├── stage4_method_comparison.csv
-    │   ├── stage5_assessment_result.csv      
-    │   ├── stage5_assumptions.json           # full parameter provenance
-    │   ├── stage6_scenario_comparison.csv    
-    │   └── stage6_shelter_planned.csv
-    │
-    ├── paper_figures/              # Publication-ready figures (PNG, 300 DPI)
-    │   ├── fig1_stage2_model_compare.png
-    │   ├── ... (Fig1 ~ Fig13)
-    │   └── stage6_evacuation_map_planned.png
-    │
-    ├── Spatial_TIFs/               # Georeferenced raster outputs (EPSG:32649)
-    │   ├── stage4_hengzhou_mask.tif          # 0 bg / 1 new water / 2 permanent
-    │   └── stage5_risk_level.tif             # 1km, 1–5 risk classes
-    │
-    └── README.md
-
----
 
 ## Core Methods & Technical Highlights
 
