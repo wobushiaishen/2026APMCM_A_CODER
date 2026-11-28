@@ -1,3 +1,6 @@
+数据源分为官方和外来，官方即是2026APMCM的附件一，剩下这些都是外来数据
+
+
 本研究采用的灾后 SAR 数据为 Sentinel-1D 卫星（S1D）的 Level-1 地距多视影像（GRDH），标识符为 S1D_IW_GRDH_1SDV_20260704T104923_20260704T104948_003523_0063E9。数据通过 Copernicus Data Space Ecosystem 的 Python API 下载，原始文件为 S1_raw.nc。该影像获取于 2026年7月4日 10:49 UTC，采用干涉宽幅（IW）成像模式，空间分辨率为 10m，包含 VV 和 VH 双极化通道。
 
 Sentinel-2 灾前光学	NCDC / Copernicus	2026-06	P3 水体指数	见数据集页面
