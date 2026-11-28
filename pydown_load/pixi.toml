@@ -1,0 +1,21 @@
+[workspace]
+authors = ["wobushiaishen <3883467725@qq.com>"]
+channels = ["conda-forge"]
+name = "pydown_load"
+platforms = ["win-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = ">=3.15.2,<3.16"
+pystac-client = ">=0.9.1,<0.10"
+planetary-computer = ">=1.0.0,<2"
+odc-stac = ">=0.5.3,<0.6"
+rioxarray = ">=0.25.1,<0.26"
+rasterio = ">=1.5.2,<2"
+xarray = ">=2026.9.0,<2027"
+netcdf4 = ">=1.7.5,<2"
+dask = ">=2026.11.0,<2027"
+tqdm = ">=4.70.1,<5"
+matplotlib = ">=3.11.2,<4"
